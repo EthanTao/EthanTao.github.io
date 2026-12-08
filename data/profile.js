@@ -11,9 +11,9 @@
 window.SITE_PROFILE = {
   meta: {
     siteTitle: { zh: "Ethan · 个人档案", en: "Ethan · Personal Terminal" },
-    callsign: "FIELD ARCHIVE",
+    callsign: "PERSONAL ARCHIVE",
     version: "REV.2026.12",
-    footerNote: { zh: "Ethan · 数字名片与个人空间", en: "Ethan · Digital Card & Personal Space" },
+    footerNote: { zh: "Ethan · 个人档案｜视觉致意《明日方舟》莱茵生命", en: "Ethan · Personal archive · Inspired by Arknights’ Rhine Lab" },
   },
 
   profile: {
@@ -43,8 +43,8 @@ window.SITE_PROFILE = {
       { label: { zh: "时区", en: "TIMEZONE" }, value: "UTC+8" },
       { label: { zh: "主题", en: "MODE" }, value: "RL-UI" },
     ],
-    // 留空显示原创几何徽记；如需头像可填入相对路径（如 ./avatar.jpg）
-    // Leave empty for the original geometric emblem, or set a relative path like ./avatar.jpg
+    // 留空显示莱茵生命阵营徽标；如需头像可填入相对路径（如 ./avatar.jpg）
+    // Leave empty for the Rhine Lab faction emblem, or set a relative path like ./avatar.jpg
     avatar: "",
   },
 
@@ -113,7 +113,7 @@ window.SITE_PROFILE = {
         en: "Create a zero-dependency, lightweight personal landing page with instant light/dark mode and bilingual switching.",
       },
       highlights: [
-        { zh: "支持 DOSSIER 浅色与 TERMINAL 深色一键切换。", en: "One-click toggle between light DOSSIER and dark TERMINAL themes." },
+        { zh: "可在白色档案和黑色终端之间切换，浏览器会记住偏好。", en: "Switch between a white dossier and black terminal. Your browser remembers the selected edition." },
         { zh: "所有公开文案集中在单一配置文件，随时可扩展社交链接。", en: "All public text lives in a single config file for easy link updates." },
       ],
       metrics: [

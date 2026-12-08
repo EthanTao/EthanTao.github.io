@@ -1,6 +1,6 @@
 # 个人主页 / Personal Terminal
 
-这是一个可直接打开的中英双语个人社交名片与主页。首页采用暖白 **Rhine Lab Dossier**，右上角的主题开关可切换到深色 **Lone Trail Terminal**。页面包含个人名片、兴趣标签、个人空间卡片与社交链接。浏览器会在允许使用本地存储时记住语言和主题。
+这是一个可直接打开的中英双语个人社交名片与主页。首页采用《明日方舟》莱茵生命风格的黑白人员档案。右上角可切换白色档案与黑色终端。页面包含个人名片、兴趣标签、个人空间卡片与社交链接。浏览器会在允许使用本地存储时记住语言和主题。
 
 ## 1. 文件结构
 
@@ -8,13 +8,13 @@
 .
 ├── data/
 │   └── profile.js    # 姓名、履历、项目、联系方式等双语内容
-├── index.html         # 页面结构、导航和原创徽记
+├── index.html         # 页面结构、导航和档案封面
 ├── styles.css        # 两套主题、排版和响应式样式
 ├── app.js            # 切换、筛选、弹窗、时钟与邮箱复制
 └── README.md         # 本地预览与部署说明
 ```
 
-页面直接运行 HTML、CSS 和原生 JavaScript。Google Fonts 联网时提供字体，离线时使用系统字体。档案内容和交互均在本地运行。
+页面直接运行 HTML、CSS 和原生 JavaScript。字体与图像均可离线使用。档案内容和交互均在本地运行。
 
 ## 2. 本地预览
 
@@ -33,12 +33,16 @@ python -m http.server 8000
 | 字段 | 修改内容 |
 | --- | --- |
 | `meta` | 更新浏览器页签标题、呼号、版本号和页脚说明。 |
-| `profile` | 替换姓名、简介、关键词和统计。将 `avatar` 留空可显示原创几何徽记。使用本地照片时填 `./avatar.jpg` 等相对路径，并将照片一起发布。 |
+| `profile` | 替换姓名、简介、关键词和统计。将 `avatar` 留空可显示莱茵生命阵营徽标。使用本地照片时填 `./avatar.jpg` 等相对路径，并将照片一起发布。 |
 | `research` / `timeline` | 更新研究方向与履历。条目按数组顺序展示。 |
 | `categories` / `projects` | 保留 `all` 分类，保证每个项目的 `category` 与分类 ID 匹配、项目 `id` 唯一。项目状态可用 `ACTIVE`、`DEPLOYED`、`PUBLISHED`，颜色可用 `orange`、`olive`、`teal`。按需提供 GitHub、论文和演示链接。 |
 | `contact` | 更新邮箱和各个渠道。修改邮箱时同步更新 `channels` 内邮箱条目的 `value` 和 `mailto:` 链接。 |
 
-当前姓名、履历和项目配置均为样例。项目链接用于展示相关公开资源，渠道也使用占位地址。发布前请替换为自己的资料，并更新 `meta.footerNote`。
+本页使用公开昵称 Ethan 与公开 GitHub 链接。`timeline` 和 `contact.email` 留空时对应区域会隐藏。
+
+## 视觉素材
+
+莱茵生命阵营徽标来自《明日方舟》，权利归鹰角网络及相关权利人所有。此站为个人主页。素材来自 [PRTS Design 使用的游戏图像](https://github.com/MooncellWiki/prts-design/blob/master/preview/assets/camp/rhine.png)，以 `rhine-lab.png` 随站点加载。
 
 ## 4. 部署到 GitHub Pages
 

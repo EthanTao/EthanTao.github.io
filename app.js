@@ -32,7 +32,7 @@
     navProjects: { zh: "空间", en: "SPACE" },
     navContact: { zh: "社交", en: "SOCIAL" },
     switchLanguage: { zh: "切换至英文 / Switch to English", en: "Switch to Chinese / 切换至中文" },
-    terminalTheme: { zh: "终端主题", en: "Terminal theme" },
+    terminalTheme: { zh: "黑色终端模式", en: "Black terminal mode" },
     openMenu: { zh: "打开导航", en: "Open navigation" },
     closeMenu: { zh: "关闭导航", en: "Close navigation" },
     profileLabel: { zh: "个人档案", en: "PROFILE" },
@@ -319,6 +319,7 @@
     }
     languageToggle.setAttribute("aria-label", message("switchLanguage"));
     themeToggle.setAttribute("aria-label", message("terminalTheme"));
+    applyTheme();
     nav.setAttribute("aria-label", message("navLabel"));
     filters.setAttribute("aria-label", message("filterLabel"));
     closeDossier.setAttribute("aria-label", message("closeDossier"));
@@ -334,7 +335,9 @@
     const terminal = state.theme === "dark";
     root.setAttribute("data-theme", state.theme);
     themeToggle.setAttribute("aria-checked", String(terminal));
-    byId("theme-label").textContent = terminal ? "TERMINAL" : "DOSSIER";
+    byId("theme-label").textContent = state.lang === "zh"
+      ? (terminal ? "黑色终端" : "白色档案")
+      : (terminal ? "BLACK" : "WHITE");
   }
 
   function runClock() {
