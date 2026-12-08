@@ -10,8 +10,8 @@
  */
 window.SITE_PROFILE = {
   meta: {
-    siteTitle: { zh: "Ethan · 个人空间", en: "Ethan · Personal Terminal" },
-    callsign: "RL-NODE // 01",
+    siteTitle: { zh: "Ethan · 个人档案", en: "Ethan · Personal Terminal" },
+    callsign: "FIELD ARCHIVE",
     version: "REV.2026.12",
     footerNote: { zh: "Ethan · 数字名片与个人空间", en: "Ethan · Digital Card & Personal Space" },
   },
@@ -20,15 +20,15 @@ window.SITE_PROFILE = {
     name: { zh: "Ethan", en: "Ethan" },
     handle: "@EthanTao",
     idCode: "NODE-042",
-    role: { zh: "代码 · 探索 · 数字角落", en: "Code · Exploration · Digital Corner" },
+    role: { zh: "代码、机器人与数字设计", en: "Code, robotics & digital design" },
     affiliation: { zh: "PERSONAL TERMINAL // ONLINE", en: "PERSONAL TERMINAL // ONLINE" },
     location: { zh: "UTC+8", en: "UTC+8" },
     status: { zh: "在线 // 欢迎来访", en: "ONLINE // WELCOME" },
     clearance: "PUBLIC",
     bio: [
       {
-        zh: "你好，我是 Ethan。这里是我的个人小站与社交名片，用来放一些平时折腾的小玩意、感兴趣的领域和常用社交入口。",
-        en: "Hi, I'm Ethan. Welcome to my personal corner on the web — a lightweight hub for things I enjoy, side experiments, and social links.",
+        zh: "我喜欢研究机器如何看见世界，也喜欢拆开一个好用的工具，弄清它如何工作。这里收着我关注的话题、做过的小项目，以及可以找到我的地方。",
+        en: "I enjoy exploring how machines see the world and taking useful tools apart to understand how they work. This archive collects my interests, side projects, and places to find me.",
       },
     ],
     keywords: [

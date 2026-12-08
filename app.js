@@ -35,22 +35,22 @@
     terminalTheme: { zh: "终端主题", en: "Terminal theme" },
     openMenu: { zh: "打开导航", en: "Open navigation" },
     closeMenu: { zh: "关闭导航", en: "Close navigation" },
-    profileLabel: { zh: "数字名片", en: "DIGITAL CARD" },
-    viewArchive: { zh: "逛逛空间", en: "Explore space" },
+    profileLabel: { zh: "个人档案", en: "PROFILE" },
+    viewArchive: { zh: "翻阅项目档案", en: "Browse projects" },
     getInTouch: { zh: "社交链接", en: "Social links" },
     handle: { zh: "账号", en: "HANDLE" },
     location: { zh: "时区", en: "TIMEZONE" },
-    researchTitle: { zh: "兴趣与关注", en: "Interests & vibes" },
+    researchTitle: { zh: "兴趣索引", en: "Interests" },
     researchSubtitle: { zh: "日常关注 // 话题标签", en: "TOPICS // INTERESTS" },
     timelineTitle: { zh: "历程记录", en: "Milestones" },
     timelinePeriod: { zh: "时段", en: "PERIOD" },
     timelineEntry: { zh: "事件", en: "EVENT" },
     timelineNote: { zh: "记录", en: "RECORD" },
-    projectsTitle: { zh: "个人空间", en: "Personal space" },
+    projectsTitle: { zh: "项目档案", en: "Project files" },
     projectsSubtitle: { zh: "折腾记录 // 收藏", en: "TINKERING // LINKS" },
     filterLabel: { zh: "内容分类", en: "Categories" },
     emptyArchive: { zh: "该分类暂无条目。", en: "No entries in this category." },
-    openDossier: { zh: "查看详情", en: "OPEN CARD" },
+    openDossier: { zh: "展开档案", en: "Open file" },
     close: { zh: "关闭", en: "Close" },
     closeDossier: { zh: "关闭详情卡片", en: "Close detail card" },
     objective: { zh: "简介", en: "OVERVIEW" },
@@ -60,7 +60,7 @@
     github: { zh: "GitHub", en: "GitHub" },
     paper: { zh: "链接", en: "Link" },
     demo: { zh: "访问", en: "Visit" },
-    contactTitle: { zh: "社交链接", en: "Social & links" },
+    contactTitle: { zh: "通讯录", en: "Contact" },
     contactSubtitle: { zh: "互相关注 // 找到我", en: "CONNECT // ELSEWHERE" },
     copyEmail: { zh: "复制邮箱", en: "Copy email" },
     copied: { zh: "已复制", en: "COPIED" },
@@ -178,7 +178,6 @@
       "profile-name": profile.name,
       "profile-role": profile.role,
       "profile-affiliation": profile.affiliation,
-      "profile-status": profile.status,
       "personnel-id": profile.idCode,
       "personnel-clearance": profile.clearance,
       "personnel-handle": profile.handle,
@@ -200,7 +199,7 @@
       const card = node("article", "record-card clipped");
       card.dataset.accent = domain.accent;
       const record = node("div", "record-meta mono");
-      record.append(node("span", "", domain.id), node("span", "", domain.code));
+      record.append(node("span", "", domain.id));
       card.append(record, node("h3", "", domain.title), node("p", "record-description", domain.description), chips(domain.tags));
       return card;
     });
