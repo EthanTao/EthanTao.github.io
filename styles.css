@@ -1,42 +1,42 @@
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  --bg: #F4F2EC;
-  --surface: #FAF9F5;
-  --surface-alt: #ECE9E0;
-  --text: #1A1C1E;
-  --text-muted: #575B62;
-  --hairline: #D4D0C5;
-  --hairline-strong: #1A1C1E;
-  --accent-orange: #E56414;
-  --accent-olive: #56735D;
-  --accent-teal: #2A6B7C;
-  --orange-ink: #A43E09;
-  --gridline: rgb(87 91 98 / 6%);
-  --backdrop: rgb(26 28 30 / 58%);
+  --bg: #ededed;
+  --surface: #fff;
+  --surface-alt: #eee;
+  --text: #121212;
+  --text-muted: #535353;
+  --hairline: #c6c6c6;
+  --hairline-strong: #181818;
+  --accent-orange: #666;
+  --accent-olive: #414141;
+  --accent-teal: #777;
+  --orange-ink: #292929;
+  --gridline: rgb(68 68 68 / 5%);
+  --backdrop: rgb(20 20 20 / 65%);
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0E1013;
-  --surface: #15181D;
-  --surface-alt: #1C2027;
-  --text: #EDEBE4;
-  --text-muted: #969CA6;
-  --hairline: #2A2F38;
-  --hairline-strong: #EDEBE4;
-  --accent-orange: #FF6B1A;
-  --accent-olive: #76A882;
-  --accent-teal: #38BDF8;
-  --orange-ink: #FF9150;
-  --gridline: rgb(150 156 166 / 8%);
+  --bg: #111;
+  --surface: #191919;
+  --surface-alt: #292929;
+  --text: #f5f5f5;
+  --text-muted: #bababa;
+  --hairline: #4d4d4d;
+  --hairline-strong: #d3d3d3;
+  --accent-orange: #dedede;
+  --accent-olive: #afafaf;
+  --accent-teal: #919191;
+  --orange-ink: #e5e5e5;
+  --gridline: rgb(155 155 155 / 6%);
   --backdrop: rgb(0 0 0 / 74%);
 }
 
 :root {
   --font-body: "Space Grotesk", "Noto Sans SC", system-ui, "Microsoft YaHei", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, Consolas, "Noto Sans SC", "Microsoft YaHei", monospace;
-  --content-width: 1296px;
+  --content-width: 1220px;
   --gutter: clamp(1rem, 3.4vw, 3rem);
   --header-height: 72px;
   --cut: 12px;
@@ -683,3 +683,66 @@ a.channel-row:focus-visible { outline-offset: -3px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Alternate positive and negative editions of the same personnel file. */
+:root { --plate: #1c1c1c; --plate-ink: #f5f5f5; --plate-line: #666; --mark-filter: none; }
+[data-theme="dark"] { --plate: #e4e4e4; --plate-ink: #151515; --plate-line: #999; --mark-filter: invert(1); }
+body { background-size: 40px 40px; }
+.command-shell { min-height: calc(var(--header-height) - 1px); }
+.wordmark-emblem { object-fit: contain; filter: invert(1); }
+[data-theme="dark"] .wordmark-emblem { filter: none; }
+.wordmark-text { display: flex; flex-direction: column-reverse; }
+.wordmark-name { font: 800 1.45rem/.95 Arial, sans-serif; }
+.callsign { font-size: .75rem; letter-spacing: .07em; }
+.site-main { padding-top: clamp(1.35rem, 3.4vw, 3.1rem); }
+.hero { border: 1px solid var(--hairline); border-top: 4px solid var(--hairline-strong); }
+.hero-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); padding: 0; gap: 0; align-items: stretch; }
+.hero-copy { padding: clamp(1.5rem, 4vw, 4rem); align-self: center; }
+.section-index { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem; }
+.section-index span:first-child { display: flex; gap: .65rem; align-items: center; letter-spacing: .09em; font-weight: 700; }
+.section-index span:first-child::before { content: ""; width: 1.7rem; height: .44rem; background: repeating-linear-gradient(115deg, var(--orange-ink) 0 2px, transparent 2px 4px); }
+.hero h1, :lang(zh-CN) .hero h1 { font: 850 clamp(5.1rem, 8.8vw, 8.4rem)/.93 Arial, "Microsoft YaHei", sans-serif; margin: .28em 0 .16em; letter-spacing: -.075em; }
+.profile-role { font-size: clamp(1.05rem, 1.65vw, 1.42rem); letter-spacing: .015em; }
+.profile-bio { line-height: 1.85; max-width: 36em; }
+.chip { border-color: transparent; background: var(--surface-alt); color: var(--text-muted); }
+.action-row { margin-top: 1.65rem; }
+.button-primary { background: #161616; border-color: #161616; color: #fff; box-shadow: none; }
+[data-theme="dark"] .button-primary { background: #eee; border-color: #eee; color: #111; }
+.personnel-card { display: flex; flex-direction: column; padding: 1rem 1.35rem .85rem; clip-path: none; border: 0; background: var(--plate); color: var(--plate-ink); }
+.personnel-card::before { display: none; }
+.personnel-header, .personnel-details, .plate-caption { background: transparent; border-color: var(--plate-line); }
+.personnel-header { padding: .2rem 0 .6rem; }
+.personnel-id { font-weight: 500; letter-spacing: .06em; }
+.clearance { border-color: var(--plate-line); color: var(--plate-ink); }
+.personnel-visual { position: relative; flex: 1; min-height: 15rem; aspect-ratio: auto; background: var(--plate); }
+.plate-art { width: 100%; height: 100%; min-height: 15rem; background: center / auto 105% no-repeat url("./rhine-lab.png"); filter: var(--mark-filter); }
+.plate-caption { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .35rem; padding: .3rem 0 .75rem; }
+.plate-caption strong { font: 800 clamp(1.8rem, 3vw, 2.9rem)/1 Arial, sans-serif; letter-spacing: -.045em; }
+.plate-caption span { font: .75rem var(--font-mono); letter-spacing: .1em; }
+.personnel-details > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: .6rem; padding: .55rem 0 0; }
+.personnel-details > div + div { border: 0; justify-content: flex-end; }
+.personnel-details dt { color: var(--plate-ink); }
+.site-section { margin-top: clamp(2.4rem, 4.6vw, 4rem); }
+.section-title h2 { font-family: var(--font-body); font-size: clamp(1.65rem, 2.8vw, 2.2rem); }
+.section-title::before { content: ""; width: .5rem; height: 1.2rem; align-self: center; background: var(--accent-olive); }
+.research-grid .record-card { border-top-width: 1px; padding: 1.35rem 1.45rem; }
+.record-meta { font-size: .8125rem; }
+.research-grid .record-meta::after { content: ""; width: 2.5rem; height: .55rem; background: repeating-linear-gradient(90deg, var(--record-accent) 0 1px, transparent 1px 3px, var(--record-accent) 3px 5px, transparent 5px 8px); }
+.project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 700px) {
+  .hero-grid, .project-grid, .research-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { padding: 1.65rem 1.35rem 2rem; }
+  .personnel-visual, .plate-art { min-height: 0; }
+  .personnel-visual { aspect-ratio: 1.65; }
+  .personnel-card { padding-inline: 1rem; }
+}
+@media (max-width: 460px) {
+  .wordmark-text { flex-direction: row-reverse; }
+}
+
+.personnel-visual { background-image: linear-gradient(90deg, transparent calc(50% - .5px), var(--plate-line) 50%, transparent calc(50% + .5px)), repeating-linear-gradient(0deg, transparent 0 31px, color-mix(in srgb, var(--plate-line) 24%, transparent) 31px 32px), repeating-linear-gradient(90deg, transparent 0 31px, color-mix(in srgb, var(--plate-line) 24%, transparent) 31px 32px); background-size: auto; }
+.personnel-visual::before, .personnel-visual::after { content: ""; position: absolute; left: 0; width: 100%; height: 6px; opacity: .66; background: repeating-linear-gradient(90deg,var(--plate-line) 0 1px, transparent 1px 10px); }
+.personnel-visual::before { top: 8px; }
+.personnel-visual::after { bottom: 8px; }
+.plate-caption { align-items: end; }
+.hero h1::after { content: ""; display: inline-block; margin-inline-start: .08em; width: .15em; height: .15em; background: currentColor; }
