@@ -71,6 +71,8 @@
   const statusLabels = {
     ACTIVE: { zh: "进行中", en: "ACTIVE" },
     DEPLOYED: { zh: "已部署", en: "DEPLOYED" },
+    PLANNING: { zh: "实验设计", en: "EXPERIMENT DESIGN" },
+    EXPERIENCE: { zh: "过往项目", en: "PAST PROJECT" },
     PUBLISHED: { zh: "已发布", en: "PUBLISHED" },
   };
 
@@ -223,7 +225,7 @@
   function projectMetadata(project) {
     const status = node("span", "status-pill", localize(statusLabels[project.status]) || project.status);
     status.dataset.status = project.status;
-    return [node("span", "", `${project.id} // ${project.year}`), status];
+    return [node("span", "", [project.id, project.year].filter(Boolean).join(" // ")), status];
   }
 
   function projectCard(project) {
@@ -430,7 +432,7 @@
     const content = byId("dossier-content");
     content.replaceChildren(
       dossierBlock("objective", node("p", "", project.objective)),
-      dossierBlock("highlights", highlights),
+      ...(project.highlights.length ? [dossierBlock("highlights", highlights)] : []),
       dossierBlock("metrics", metrics),
       dossierBlock("stack", chips(project.stack, true)),
     );
